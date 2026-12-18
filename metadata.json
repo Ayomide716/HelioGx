@@ -1,0 +1,8 @@
+{
+  "name": "HeliosXR: Solar System Explorer",
+  "description": "Interactive 3D Solar System and Universe Explorer powered by WebXR and Three.js with custom atmospheric shaders, planetary fly-throughs, and layered SVG diagram generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
